@@ -1,0 +1,5 @@
+import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { ContactForm } from '@/components/contact-form'
+import { email, phone, whatsapp, PageShell } from '@/components/site-shell'
+export const metadata={title:'Contact Green Tag Solar Energy | Solapur',description:'Request a solar consultation from Green Tag Solar Energy. Contact our Solapur team for rooftop, commercial, industrial and EPC solutions.'}
+export default function Contact(){return <PageShell eyebrow="Start a conversation" title={<>Your next step starts <em>here.</em></>} intro="Tell us what you are considering. We will get back with a practical next step for your property."><section className="section"><div className="container contact-layout"><ContactForm/><aside className="contact-aside"><p className="eyebrow">Direct lines</p><a href={phone}><Phone size={19}/>7387761292<br/><small>8308001998</small></a><a href={email}><Mail size={19}/>greentagsolarenergy@gmail.com</a><a href={whatsapp}><MessageCircle size={19}/>Message on WhatsApp</a><p className="address"><MapPin size={19}/>A/P-Bhalawani, Tal-Pandharpur,<br/>Dist-Solapur, Maharashtra</p></aside></div></section></PageShell>}
